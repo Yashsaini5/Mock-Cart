@@ -34,28 +34,29 @@
 Mock Cart/
 │
 ├── backend/
-│ ├── server.js
-│ ├── config/
-│ ├── routes/
-│ ├── controllers/
-│ └── models/
+│   ├── server.js
+│   ├── config/
+│   ├── routes/
+│   ├── controllers/
+│   └── models/
 │
 ├── frontend/
-│ ├── src/
-│ │ ├── components/
-│ │ ├── context/
-│ │ ├── pages/
-│ │ ├── App.jsx
-│ │ └── main.jsx
-│ └── package.json
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── pages/
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│   └── package.json
 │
-├── assets/ # 📸 Screenshots for README
-│ ├── home.png
-│ ├── cart.png
-│ ├── checkout.png
-│ └── receipt.png
+├── assets/ 
+│   ├── home.png
+│   ├── cart.png
+│   ├── checkout.png
+│   └── receipt.png
 │
 └── README.md
+
 
 ---
 
@@ -85,12 +86,14 @@ npm install
 npm run dev
 
 ## 🌐 API Endpoints Summary
-Method	Endpoint	Description
-GET	/api/products	Fetch all products
-POST	/api/cart/add	Add item to cart
-PUT	/api/cart/update	Update quantity / remove item
-GET	/api/cart	Fetch user cart items
-POST	/api/checkout	Mock checkout / generate receipt
+| **Method** | **Endpoint**       | **Description**                                        |
+| ---------- | ------------------ | ------------------------------------------------------ |
+| **GET**    | `/api/products`    | Fetch all products                                     |
+| **POST**   | `/api/cart/add`    | Add an item to the cart                                |
+| **PUT**    | `/api/cart/update` | Update item quantity or remove an item                 |
+| **GET**    | `/api/cart`        | Retrieve all cart items for the user                   |
+| **POST**   | `/api/checkout`    | Perform mock checkout and generate a simulated receipt |
+
 
 ## 🧾 Screenshots
 ### 🏠 Home Page  
